@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm Shameka Burnett 👋
 
-<!--
-**Sburn24/Sburn24** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 MS Applied Data Science – Syracuse University  
+📍 Cleveland, OH  
 
-Here are some ideas to get you started:
+## Interests
+Machine Learning  
+Natural Language Processing (NLP)  
+Data Visualization  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tools
+Python • Pandas • Scikit-learn • NLP • TF-IDF • Matplotlib  
+
+## Featured Projects
+- Fake News Classification using NLP
